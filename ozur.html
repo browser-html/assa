@@ -1,0 +1,220 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Özür Dilerim...</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd6e7,#ffeaf2,#ffd1dc);
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:750px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(12px);
+    border-radius:30px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(255,105,180,0.25);
+    animation:fade 2s ease;
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    font-size:52px;
+    color:#ff4f8b;
+    margin-bottom:25px;
+    animation:float 3s infinite ease-in-out;
+}
+
+.text{
+    color:#5e4b56;
+    font-size:20px;
+    line-height:1.9;
+    font-weight:400;
+}
+
+.highlight{
+    color:#ff3f7f;
+    font-weight:600;
+}
+
+.love{
+    margin-top:35px;
+    font-size:34px;
+    color:#ff2e74;
+    font-weight:bold;
+    animation:pulse 2s infinite;
+}
+
+.small{
+    margin-top:20px;
+    font-size:15px;
+    color:#86606d;
+    opacity:0.8;
+}
+
+.heart{
+    position:absolute;
+    color:#ff7aa8;
+    font-size:22px;
+    animation:fall linear infinite;
+}
+
+button{
+    margin-top:35px;
+    padding:14px 35px;
+    border:none;
+    border-radius:40px;
+    background:#ff4f8b;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 20px rgba(255,79,139,0.4);
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#ff2f73;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+    100%{transform:translateY(0);}
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-10vh);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💗 Özür Dilerim 💗</h1>
+
+<div class="text">
+
+Bazen bir şey olduğunda geçmişi açıp seni suçluyorum...  
+Ve bunu yaparken aslında seni ne kadar kırdığımı sonradan fark ediyorum.
+
+<br><br>
+
+O an sinirle konuşuyorum,  
+kendimi haklı çıkarmaya çalışıyorum…  
+ama gerçek şu ki <span class="highlight">haklı değildim.</span>
+
+<br><br>
+
+Sana böyle davranmamalıydım.  
+Çünkü sen benim hayatımda kırmayı en son isteyeceğim insansın.
+
+<br><br>
+
+Belki gururum yüzünden yanlış şeyler söyledim…  
+ama içimdeki tek gerçek şu:
+
+<br><br>
+
+<span class="highlight">
+Seni kaybetmek istemiyorum.
+</span>
+
+<br><br>
+
+Hatalarımı kabul ediyorum.  
+Bahane üretmek istemiyorum.  
+Sadece seni ne kadar üzdüğümü anladığımı bilmeni istiyorum.
+
+<br><br>
+
+Ve sana söz veriyorum…  
+bir daha seni kırmamak için elimden geleni yapacağım.
+
+<br><br>
+
+Lütfen bana bir şans daha ver.  
+Gel konuşalım…  
+Çünkü sensiz olmak düşüncesi bile canımı acıtıyor.
+
+</div>
+
+<div class="love">
+Seni Çok Seviyorum 🤍
+</div>
+
+<div class="small">
+“Keşke zamanı geri alabilsem de seni kırdığım anı silebilsem...”
+</div>
+
+<button onclick="alert('Sadece seni mutlu etmek istiyorum ❤️')">
+Bana Bir Şans Daha Ver
+</button>
+
+</div>
+
+<script>
+for(let i=0;i<35;i++){
+
+    let heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*5+4)+"s";
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
+```
